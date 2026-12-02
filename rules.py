@@ -20,7 +20,7 @@ SOURCES = {
         "url": "https://www.govinfo.gov/content/pkg/FR-2024-08-14/html/2024-17956.htm",
         "says": "NIST's first post-quantum standards: ML-KEM for key establishment, ML-DSA and SLH-DSA for signatures.",
     },
-    "ANTHROPIC_LATTICE_2026": {
+    "LATTICE_RESEARCH_2026": {
         "title": "Theoretical papers on lattice cryptography published 30 Nov 2026, as reported by The Block",
         "url": "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218",
         "says": "No practical threat to real-world key sizes, but the results lowered the authors' long-term "
@@ -124,10 +124,10 @@ RULES = [
                      r"|MLKEM768[-_]?X25519")),
     # --- post-quantum standards -------------------------------------------
     dict(id="ml-kem", name="ML-KEM (Kyber)", primitive="kem", rating="PQC_WATCH", nistq=None,
-         source=["FIPS_203_205", "ANTHROPIC_LATTICE_2026"],
+         source=["FIPS_203_205", "LATTICE_RESEARCH_2026"],
          pattern=_rx(_NOT_WORD_BEFORE + r"(?:ML[-_]?KEM(?:[-_]?(?:512|768|1024))?|Kyber(?:[-_]?(?:512|768|1024))?)" + _NOT_WORD_AFTER)),
     dict(id="ml-dsa", name="ML-DSA (Dilithium)", primitive="signature", rating="PQC_WATCH", nistq=None,
-         source=["FIPS_203_205", "ANTHROPIC_LATTICE_2026"],
+         source=["FIPS_203_205", "LATTICE_RESEARCH_2026"],
          pattern=_rx(r"(?:(?<![A-Za-z0-9])|(?<=Hash))(?:ML[-_]?DSA(?:[-_]?(?:44|65|87))?|Dilithium[2-5]?)" + _NOT_WORD_AFTER)),
     dict(id="slh-dsa", name="SLH-DSA (SPHINCS+)", primitive="signature", rating="PQC_OK", nistq=None,
          source=["FIPS_203_205"],
