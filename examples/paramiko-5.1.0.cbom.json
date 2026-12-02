@@ -1,0 +1,1726 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:9430d65f-5877-4a03-813e-360f867dd76b",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-01T16:11:18Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "crypto-inventory-mcp",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "name": "paramiko-5.1.0-py3-none-any",
+      "bom-ref": "target"
+    }
+  },
+  "components": [
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto-sha1",
+      "name": "SHA-1",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "paramiko/config.py",
+            "line": 31
+          },
+          {
+            "location": "paramiko/config.py",
+            "line": 449
+          },
+          {
+            "location": "paramiko/hostkeys.py",
+            "line": 25
+          },
+          {
+            "location": "paramiko/hostkeys.py",
+            "line": 294
+          },
+          {
+            "location": "paramiko/hostkeys.py",
+            "line": 299
+          },
+          {
+            "location": "paramiko/hostkeys.py",
+            "line": 300
+          },
+          {
+            "location": "paramiko/sftp.py",
+            "line": 161
+          },
+          {
+            "location": "paramiko/sftp_server.py",
+            "line": 26
+          },
+          {
+            "location": "paramiko/sftp_server.py",
+            "line": 83
+          },
+          {
+            "location": "paramiko/sftp_server.py",
+            "line": 83
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 30
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 192
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 194
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 289
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 289
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 290
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 290
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 1891
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 1892
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "crypto-inventory-mcp:rating",
+          "value": "RETIRE"
+        },
+        {
+          "name": "crypto-inventory-mcp:rating-label",
+          "value": "Already weak today (quantum or not)"
+        },
+        {
+          "name": "crypto-inventory-mcp:sources",
+          "value": "https://csrc.nist.gov/news/2022/nist-transitioning-away-from-sha-1-for-all-apps"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto-md5",
+      "name": "MD5",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "paramiko/pkey.py",
+            "line": 29
+          },
+          {
+            "location": "paramiko/pkey.py",
+            "line": 390
+          },
+          {
+            "location": "paramiko/pkey.py",
+            "line": 653
+          },
+          {
+            "location": "paramiko/sftp.py",
+            "line": 161
+          },
+          {
+            "location": "paramiko/sftp_server.py",
+            "line": 26
+          },
+          {
+            "location": "paramiko/sftp_server.py",
+            "line": 83
+          },
+          {
+            "location": "paramiko/sftp_server.py",
+            "line": 83
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 30
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 193
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 195
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 295
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 295
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 296
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 296
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "crypto-inventory-mcp:rating",
+          "value": "RETIRE"
+        },
+        {
+          "name": "crypto-inventory-mcp:rating-label",
+          "value": "Already weak today (quantum or not)"
+        },
+        {
+          "name": "crypto-inventory-mcp:sources",
+          "value": "https://www.rfc-editor.org/rfc/rfc6151"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto-3des",
+      "name": "Triple DES (3DES)",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "block-cipher"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "paramiko/pkey.py",
+            "line": 59
+          },
+          {
+            "location": "paramiko/pkey.py",
+            "line": 61
+          },
+          {
+            "location": "paramiko/pkey.py",
+            "line": 140
+          },
+          {
+            "location": "paramiko/pkey.py",
+            "line": 141
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 135
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 137
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 183
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 266
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 267
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "crypto-inventory-mcp:rating",
+          "value": "RETIRE"
+        },
+        {
+          "name": "crypto-inventory-mcp:rating-label",
+          "value": "Already weak today (quantum or not)"
+        },
+        {
+          "name": "crypto-inventory-mcp:sources",
+          "value": "https://doi.org/10.6028/NIST.SP.800-131Ar2"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto-ecdsa",
+      "name": "ECDSA (elliptic-curve signatures)",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "nistQuantumSecurityLevel": 0
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "paramiko/__init__.py",
+            "line": 70
+          },
+          {
+            "location": "paramiko/__init__.py",
+            "line": 70
+          },
+          {
+            "location": "paramiko/__init__.py",
+            "line": 115
+          },
+          {
+            "location": "paramiko/client.py",
+            "line": 34
+          },
+          {
+            "location": "paramiko/client.py",
+            "line": 34
+          },
+          {
+            "location": "paramiko/client.py",
+            "line": 690
+          },
+          {
+            "location": "paramiko/client.py",
+            "line": 730
+          },
+          {
+            "location": "paramiko/client.py",
+            "line": 730
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 41
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 55
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 68
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 75
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 76
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 76
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 79
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 82
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 87
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 92
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 97
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 103
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 103
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 105
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 106
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 107
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 137
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 137
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 149
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 149
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 152
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 160
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 168
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 176
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 186
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 187
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 215
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 218
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 224
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 224
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 224
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 225
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 229
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 234
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 242
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 242
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 263
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 269
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 301
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 302
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 318
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 318
+          },
+          {
+            "location": "paramiko/pkey.py",
+            "line": 173
+          },
+          {
+            "location": "paramiko/pkey.py",
+            "line": 217
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 97
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 97
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 200
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 201
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 202
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 209
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 210
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 211
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 316
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 316
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 317
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 317
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 318
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 318
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 319
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 319
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 320
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 320
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 321
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 321
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "crypto-inventory-mcp:rating",
+          "value": "AT_RISK"
+        },
+        {
+          "name": "crypto-inventory-mcp:rating-label",
+          "value": "At risk from future quantum computers"
+        },
+        {
+          "name": "crypto-inventory-mcp:sources",
+          "value": "https://csrc.nist.gov/pubs/ir/8547/final"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto-rsa",
+      "name": "RSA",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "pke",
+          "nistQuantumSecurityLevel": 0
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "paramiko/agent.py",
+            "line": 45
+          },
+          {
+            "location": "paramiko/agent.py",
+            "line": 46
+          },
+          {
+            "location": "paramiko/agent.py",
+            "line": 53
+          },
+          {
+            "location": "paramiko/agent.py",
+            "line": 53
+          },
+          {
+            "location": "paramiko/agent.py",
+            "line": 54
+          },
+          {
+            "location": "paramiko/agent.py",
+            "line": 54
+          },
+          {
+            "location": "paramiko/auth_handler.py",
+            "line": 270
+          },
+          {
+            "location": "paramiko/auth_handler.py",
+            "line": 280
+          },
+          {
+            "location": "paramiko/auth_handler.py",
+            "line": 285
+          },
+          {
+            "location": "paramiko/auth_handler.py",
+            "line": 285
+          },
+          {
+            "location": "paramiko/auth_handler.py",
+            "line": 318
+          },
+          {
+            "location": "paramiko/client.py",
+            "line": 430
+          },
+          {
+            "location": "paramiko/client.py",
+            "line": 431
+          },
+          {
+            "location": "paramiko/client.py",
+            "line": 432
+          },
+          {
+            "location": "paramiko/client.py",
+            "line": 433
+          },
+          {
+            "location": "paramiko/client.py",
+            "line": 434
+          },
+          {
+            "location": "paramiko/client.py",
+            "line": 729
+          },
+          {
+            "location": "paramiko/pkey.py",
+            "line": 41
+          },
+          {
+            "location": "paramiko/pkey.py",
+            "line": 149
+          },
+          {
+            "location": "paramiko/pkey.py",
+            "line": 150
+          },
+          {
+            "location": "paramiko/pkey.py",
+            "line": 212
+          },
+          {
+            "location": "paramiko/rsakey.py",
+            "line": 28
+          },
+          {
+            "location": "paramiko/rsakey.py",
+            "line": 41
+          },
+          {
+            "location": "paramiko/rsakey.py",
+            "line": 43
+          },
+          {
+            "location": "paramiko/rsakey.py",
+            "line": 44
+          },
+          {
+            "location": "paramiko/rsakey.py",
+            "line": 45
+          },
+          {
+            "location": "paramiko/rsakey.py",
+            "line": 46
+          },
+          {
+            "location": "paramiko/rsakey.py",
+            "line": 76
+          },
+          {
+            "location": "paramiko/rsakey.py",
+            "line": 78
+          },
+          {
+            "location": "paramiko/rsakey.py",
+            "line": 89
+          },
+          {
+            "location": "paramiko/rsakey.py",
+            "line": 90
+          },
+          {
+            "location": "paramiko/rsakey.py",
+            "line": 98
+          },
+          {
+            "location": "paramiko/rsakey.py",
+            "line": 99
+          },
+          {
+            "location": "paramiko/rsakey.py",
+            "line": 103
+          },
+          {
+            "location": "paramiko/rsakey.py",
+            "line": 132
+          },
+          {
+            "location": "paramiko/rsakey.py",
+            "line": 140
+          },
+          {
+            "location": "paramiko/rsakey.py",
+            "line": 159
+          },
+          {
+            "location": "paramiko/rsakey.py",
+            "line": 188
+          },
+          {
+            "location": "paramiko/rsakey.py",
+            "line": 196
+          },
+          {
+            "location": "paramiko/rsakey.py",
+            "line": 200
+          },
+          {
+            "location": "paramiko/rsakey.py",
+            "line": 214
+          },
+          {
+            "location": "paramiko/rsakey.py",
+            "line": 215
+          },
+          {
+            "location": "paramiko/rsakey.py",
+            "line": 226
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 203
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 204
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 212
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 213
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 312
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 313
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 314
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 315
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 795
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 796
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 1322
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 1323
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "crypto-inventory-mcp:rating",
+          "value": "AT_RISK"
+        },
+        {
+          "name": "crypto-inventory-mcp:rating-label",
+          "value": "At risk from future quantum computers"
+        },
+        {
+          "name": "crypto-inventory-mcp:sources",
+          "value": "https://csrc.nist.gov/pubs/ir/8547/final"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto-eddsa",
+      "name": "EdDSA (Ed25519 / Ed448)",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "nistQuantumSecurityLevel": 0
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "paramiko/__init__.py",
+            "line": 71
+          },
+          {
+            "location": "paramiko/__init__.py",
+            "line": 71
+          },
+          {
+            "location": "paramiko/__init__.py",
+            "line": 115
+          },
+          {
+            "location": "paramiko/client.py",
+            "line": 35
+          },
+          {
+            "location": "paramiko/client.py",
+            "line": 35
+          },
+          {
+            "location": "paramiko/client.py",
+            "line": 690
+          },
+          {
+            "location": "paramiko/client.py",
+            "line": 731
+          },
+          {
+            "location": "paramiko/client.py",
+            "line": 731
+          },
+          {
+            "location": "paramiko/ed25519key.py",
+            "line": 30
+          },
+          {
+            "location": "paramiko/ed25519key.py",
+            "line": 42
+          },
+          {
+            "location": "paramiko/ed25519key.py",
+            "line": 55
+          },
+          {
+            "location": "paramiko/pkey.py",
+            "line": 40
+          },
+          {
+            "location": "paramiko/pkey.py",
+            "line": 40
+          },
+          {
+            "location": "paramiko/pkey.py",
+            "line": 103
+          },
+          {
+            "location": "paramiko/pkey.py",
+            "line": 173
+          },
+          {
+            "location": "paramiko/pkey.py",
+            "line": 214
+          },
+          {
+            "location": "paramiko/pkey.py",
+            "line": 214
+          },
+          {
+            "location": "paramiko/pkey.py",
+            "line": 215
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 98
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 98
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 199
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 208
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 322
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 322
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 323
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 323
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "crypto-inventory-mcp:rating",
+          "value": "AT_RISK"
+        },
+        {
+          "name": "crypto-inventory-mcp:rating-label",
+          "value": "At risk from future quantum computers"
+        },
+        {
+          "name": "crypto-inventory-mcp:sources",
+          "value": "https://csrc.nist.gov/pubs/ir/8547/final"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto-ecdh",
+      "name": "ECDH / X25519 / X448 (elliptic-curve key exchange)",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "key-agree",
+          "nistQuantumSecurityLevel": 0
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "paramiko/kex_curve25519.py",
+            "line": 6
+          },
+          {
+            "location": "paramiko/kex_ecdh_nist.py",
+            "line": 21
+          },
+          {
+            "location": "paramiko/kex_ecdh_nist.py",
+            "line": 71
+          },
+          {
+            "location": "paramiko/kex_ecdh_nist.py",
+            "line": 117
+          },
+          {
+            "location": "paramiko/kex_ecdh_nist.py",
+            "line": 143
+          },
+          {
+            "location": "paramiko/kex_ecdh_nist.py",
+            "line": 149
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 20
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 59
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 60
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 61
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 68
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 84
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 91
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 110
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 112
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 139
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 143
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 193
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 198
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 100
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 216
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 217
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 218
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 330
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 331
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 332
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "crypto-inventory-mcp:rating",
+          "value": "AT_RISK"
+        },
+        {
+          "name": "crypto-inventory-mcp:rating-label",
+          "value": "At risk from future quantum computers"
+        },
+        {
+          "name": "crypto-inventory-mcp:sources",
+          "value": "https://csrc.nist.gov/pubs/ir/8547/final"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto-dh",
+      "name": "Diffie-Hellman (finite field)",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "key-agree",
+          "nistQuantumSecurityLevel": 0
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "paramiko/kex_gex.py",
+            "line": 51
+          },
+          {
+            "location": "paramiko/kex_group14.py",
+            "line": 45
+          },
+          {
+            "location": "paramiko/kex_group16.py",
+            "line": 30
+          },
+          {
+            "location": "paramiko/kex_group16.py",
+            "line": 35
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 219
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 220
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 221
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 327
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 328
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 329
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 2273
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "crypto-inventory-mcp:rating",
+          "value": "AT_RISK"
+        },
+        {
+          "name": "crypto-inventory-mcp:rating-label",
+          "value": "At risk from future quantum computers"
+        },
+        {
+          "name": "crypto-inventory-mcp:sources",
+          "value": "https://csrc.nist.gov/pubs/ir/8547/final"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto-hybrid-kem",
+      "name": "Hybrid key exchange (X25519 or P-256 + ML-KEM)",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "kem"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 45
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 54
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 104
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 225
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 226
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 336
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 337
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 337
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "crypto-inventory-mcp:rating",
+          "value": "HYBRID"
+        },
+        {
+          "name": "crypto-inventory-mcp:rating-label",
+          "value": "Hybrid (classic + quantum-safe together)"
+        },
+        {
+          "name": "crypto-inventory-mcp:sources",
+          "value": "https://www.govinfo.gov/content/pkg/FR-2024-08-14/html/2024-17956.htm; https://www.ncsc.gov.uk/whitepaper/next-steps-preparing-for-post-quantum-cryptography"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto-ml-kem",
+      "name": "ML-KEM (Kyber)",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "kem"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 26
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 28
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 57
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 58
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 60
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 61
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 66
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 72
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 75
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 88
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 88
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 90
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 131
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 132
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 135
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 135
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 136
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 189
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 190
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 192
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 197
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 104
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "crypto-inventory-mcp:rating",
+          "value": "PQC_WATCH"
+        },
+        {
+          "name": "crypto-inventory-mcp:rating-label",
+          "value": "Quantum-safe standard, on watch"
+        },
+        {
+          "name": "crypto-inventory-mcp:sources",
+          "value": "https://www.govinfo.gov/content/pkg/FR-2024-08-14/html/2024-17956.htm; https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto-sha2",
+      "name": "SHA-2 (SHA-256/384/512)",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 59
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 61
+          },
+          {
+            "location": "paramiko/ecdsakey.py",
+            "line": 63
+          },
+          {
+            "location": "paramiko/kex_curve25519.py",
+            "line": 21
+          },
+          {
+            "location": "paramiko/kex_ecdh_nist.py",
+            "line": 6
+          },
+          {
+            "location": "paramiko/kex_ecdh_nist.py",
+            "line": 6
+          },
+          {
+            "location": "paramiko/kex_ecdh_nist.py",
+            "line": 6
+          },
+          {
+            "location": "paramiko/kex_ecdh_nist.py",
+            "line": 22
+          },
+          {
+            "location": "paramiko/kex_ecdh_nist.py",
+            "line": 144
+          },
+          {
+            "location": "paramiko/kex_ecdh_nist.py",
+            "line": 150
+          },
+          {
+            "location": "paramiko/kex_gex.py",
+            "line": 26
+          },
+          {
+            "location": "paramiko/kex_gex.py",
+            "line": 51
+          },
+          {
+            "location": "paramiko/kex_gex.py",
+            "line": 55
+          },
+          {
+            "location": "paramiko/kex_group14.py",
+            "line": 26
+          },
+          {
+            "location": "paramiko/kex_group14.py",
+            "line": 45
+          },
+          {
+            "location": "paramiko/kex_group14.py",
+            "line": 46
+          },
+          {
+            "location": "paramiko/kex_group16.py",
+            "line": 24
+          },
+          {
+            "location": "paramiko/kex_group16.py",
+            "line": 30
+          },
+          {
+            "location": "paramiko/kex_group16.py",
+            "line": 35
+          },
+          {
+            "location": "paramiko/kex_group16.py",
+            "line": 36
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 54
+          },
+          {
+            "location": "paramiko/kex_mlkem.py",
+            "line": 55
+          },
+          {
+            "location": "paramiko/pkey.py",
+            "line": 29
+          },
+          {
+            "location": "paramiko/pkey.py",
+            "line": 401
+          },
+          {
+            "location": "paramiko/rsakey.py",
+            "line": 43
+          },
+          {
+            "location": "paramiko/rsakey.py",
+            "line": 44
+          },
+          {
+            "location": "paramiko/rsakey.py",
+            "line": 45
+          },
+          {
+            "location": "paramiko/rsakey.py",
+            "line": 46
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 30
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 30
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 219
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 220
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 221
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 224
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 226
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 291
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 292
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 293
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 294
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 327
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 328
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 329
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 335
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 337
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "crypto-inventory-mcp:rating",
+          "value": "OK"
+        },
+        {
+          "name": "crypto-inventory-mcp:rating-label",
+          "value": "Not significantly affected by quantum"
+        },
+        {
+          "name": "crypto-inventory-mcp:sources",
+          "value": "https://www.ncsc.gov.uk/whitepaper/next-steps-preparing-for-post-quantum-cryptography"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto-aes",
+      "name": "AES",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "block-cipher"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "paramiko/pkey.py",
+            "line": 128
+          },
+          {
+            "location": "paramiko/pkey.py",
+            "line": 129
+          },
+          {
+            "location": "paramiko/pkey.py",
+            "line": 134
+          },
+          {
+            "location": "paramiko/pkey.py",
+            "line": 135
+          },
+          {
+            "location": "paramiko/pkey.py",
+            "line": 691
+          },
+          {
+            "location": "paramiko/pkey.py",
+            "line": 693
+          },
+          {
+            "location": "paramiko/pkey.py",
+            "line": 727
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 177
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 178
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 179
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 180
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 181
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 182
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 184
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 185
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 230
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 231
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 236
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 237
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 242
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 243
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 248
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 249
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 254
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 255
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 260
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 261
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 272
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 273
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 279
+          },
+          {
+            "location": "paramiko/transport.py",
+            "line": 280
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "crypto-inventory-mcp:rating",
+          "value": "OK"
+        },
+        {
+          "name": "crypto-inventory-mcp:rating-label",
+          "value": "Not significantly affected by quantum"
+        },
+        {
+          "name": "crypto-inventory-mcp:sources",
+          "value": "https://www.ncsc.gov.uk/whitepaper/next-steps-preparing-for-post-quantum-cryptography"
+        }
+      ]
+    }
+  ]
+}

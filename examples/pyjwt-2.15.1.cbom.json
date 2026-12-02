@@ -1,0 +1,710 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:6f9056e0-6ad5-4277-88c0-51ea19b4d90b",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-01T16:11:18Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "crypto-inventory-mcp",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "name": "pyjwt-2.15.1-py3-none-any",
+      "bom-ref": "target"
+    }
+  },
+  "components": [
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto-eddsa",
+      "name": "EdDSA (Ed25519 / Ed448)",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "nistQuantumSecurityLevel": 0
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "jwt/algorithms.py",
+            "line": 53
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 54
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 55
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 57
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 58
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 59
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 92
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 92
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 92
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 92
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 97
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 97
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 101
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 101
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 138
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 169
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 950
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 951
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 952
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 953
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 984
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 984
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 1015
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 1015
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 1033
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 1033
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 1038
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 1038
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 1038
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 1051
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 1051
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 1063
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 1063
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 1063
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 1094
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 1094
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 1103
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 1104
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 1105
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 1107
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 1107
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 1108
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 1109
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 1111
+          },
+          {
+            "location": "jwt/api_jwk.py",
+            "line": 61
+          },
+          {
+            "location": "jwt/api_jwk.py",
+            "line": 62
+          },
+          {
+            "location": "jwt/utils.py",
+            "line": 136
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "crypto-inventory-mcp:rating",
+          "value": "AT_RISK"
+        },
+        {
+          "name": "crypto-inventory-mcp:rating-label",
+          "value": "At risk from future quantum computers"
+        },
+        {
+          "name": "crypto-inventory-mcp:sources",
+          "value": "https://csrc.nist.gov/pubs/ir/8547/final"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto-rsa",
+      "name": "RSA",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "pke",
+          "nistQuantumSecurityLevel": 0
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "jwt/algorithms.py",
+            "line": 61
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 66
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 67
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 68
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 69
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 127
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 128
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 129
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 135
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 136
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 137
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 156
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 157
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 158
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 166
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 167
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 168
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 524
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 543
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 580
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 597
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 622
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 623
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 629
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 638
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 658
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 666
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 667
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 668
+          },
+          {
+            "location": "jwt/api_jwk.py",
+            "line": 54
+          },
+          {
+            "location": "jwt/api_jwk.py",
+            "line": 55
+          },
+          {
+            "location": "jwt/utils.py",
+            "line": 105
+          },
+          {
+            "location": "jwt/utils.py",
+            "line": 106
+          },
+          {
+            "location": "jwt/utils.py",
+            "line": 137
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "crypto-inventory-mcp:rating",
+          "value": "AT_RISK"
+        },
+        {
+          "name": "crypto-inventory-mcp:rating-label",
+          "value": "At risk from future quantum computers"
+        },
+        {
+          "name": "crypto-inventory-mcp:sources",
+          "value": "https://csrc.nist.gov/pubs/ir/8547/final"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto-ecdsa",
+      "name": "ECDSA (elliptic-curve signatures)",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "nistQuantumSecurityLevel": 0
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "jwt/algorithms.py",
+            "line": 42
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 130
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 131
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 132
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 134
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 159
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 160
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 161
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 163
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 743
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 761
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 777
+          },
+          {
+            "location": "jwt/api_jwk.py",
+            "line": 45
+          },
+          {
+            "location": "jwt/api_jwk.py",
+            "line": 47
+          },
+          {
+            "location": "jwt/api_jwk.py",
+            "line": 49
+          },
+          {
+            "location": "jwt/api_jwk.py",
+            "line": 51
+          },
+          {
+            "location": "jwt/utils.py",
+            "line": 139
+          },
+          {
+            "location": "jwt/utils.py",
+            "line": 140
+          },
+          {
+            "location": "jwt/utils.py",
+            "line": 141
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "crypto-inventory-mcp:rating",
+          "value": "AT_RISK"
+        },
+        {
+          "name": "crypto-inventory-mcp:rating-label",
+          "value": "At risk from future quantum computers"
+        },
+        {
+          "name": "crypto-inventory-mcp:sources",
+          "value": "https://csrc.nist.gov/pubs/ir/8547/final"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto-dsa",
+      "name": "DSA",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "nistQuantumSecurityLevel": 0
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "jwt/utils.py",
+            "line": 104
+          },
+          {
+            "location": "jwt/utils.py",
+            "line": 138
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "crypto-inventory-mcp:rating",
+          "value": "AT_RISK"
+        },
+        {
+          "name": "crypto-inventory-mcp:rating-label",
+          "value": "At risk from future quantum computers"
+        },
+        {
+          "name": "crypto-inventory-mcp:sources",
+          "value": "https://csrc.nist.gov/pubs/ir/8547/final"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto-sha2",
+      "name": "SHA-2 (SHA-256/384/512)",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "jwt/algorithms.py",
+            "line": 148
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 149
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 150
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 156
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 157
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 158
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 159
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 160
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 161
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 162
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 164
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 166
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 167
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 168
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 320
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 320
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 321
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 321
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 322
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 322
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 508
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 508
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 509
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 509
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 510
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 510
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 699
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 699
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 700
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 700
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 701
+          },
+          {
+            "location": "jwt/algorithms.py",
+            "line": 701
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "crypto-inventory-mcp:rating",
+          "value": "OK"
+        },
+        {
+          "name": "crypto-inventory-mcp:rating-label",
+          "value": "Not significantly affected by quantum"
+        },
+        {
+          "name": "crypto-inventory-mcp:sources",
+          "value": "https://www.ncsc.gov.uk/whitepaper/next-steps-preparing-for-post-quantum-cryptography"
+        }
+      ]
+    }
+  ]
+}
