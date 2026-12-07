@@ -56,6 +56,17 @@ Tools: `scan_folder`, `get_report`, `get_cbom`, `explain_rating`. Runs locally o
 - **Fenced.** The MCP server only scans inside one allowed folder, resolves links before checking, and never follows linked files out of it.
 - **No secrets in output.** Long key-like strings are masked in the findings file; a private key stored in code raises its own warning.
 
+## Checks the AI didn't write
+
+This code is written with an AI (Claude, credited as co-author), and a person decides every change. Because the same AI writes the tests too, three checks from outside run on every pull request to main, every push to main and every Monday:
+
+- **[CodeQL](https://codeql.github.com/)** (GitHub): code analysis for security flaws in the Python code and the GitHub workflows. First run, 7 Dec 2026: no findings in either. Each run lists its findings in its log, and they show in the repository's Security tab.
+- **[Bandit](https://bandit.readthedocs.io/)** (PyCQA): a Python security linter, at every severity, over all the code except the tests (pytest is built on assert statements). First run: no findings.
+- **[pip-audit](https://pypi.org/project/pip-audit/)** (PyPA): every package it installs (the three listed in requirements.txt are pinned to exact versions), checked against the public Python vulnerability database. First run: no known vulnerabilities.
+- **Dependabot** (GitHub), alongside them: a weekly pull request when a package or a workflow action has a newer version.
+
+The 14 tests also run on every pull request and push to main.
+
 ## Limits
 
 It matches algorithm names in code and config. It does not check key sizes, follow how code uses an algorithm, or see running systems, cloud key stores or compiled programs. Whole comment lines are skipped; a comment at the end of a code line is still read. **Every finding needs a person to confirm it**: that is what the sign-off table is for.
